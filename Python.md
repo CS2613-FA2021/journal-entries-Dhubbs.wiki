@@ -20,4 +20,3 @@
 
 # Under the Hood:
 * Believe it is interpreted in C
-* e
