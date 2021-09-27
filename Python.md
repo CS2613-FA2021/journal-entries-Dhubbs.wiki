@@ -8,11 +8,12 @@
 * seems to just work
 
 # Data Structures and Libraries
-* dont have to declare type
+* don't have to declare types
 * can still cast to type
 * modifiable lists are very nice
 * functions can return multiple values
 * classes refer to themselves using self instead of this
+* Dictionaries can use nearly any type as a key
 
 # Supported Paradigms
 
@@ -20,3 +21,4 @@
 
 # Under the Hood:
 * Believe it is interpreted in C
+
