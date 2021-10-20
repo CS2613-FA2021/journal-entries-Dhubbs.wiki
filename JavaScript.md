@@ -1,14 +1,45 @@
 # Syntax and Semantics 
-* In JavaSctipt everything is treated as an object. 
+## Variables
+ 
 * Typical math functions +*-
 * The five primitive data types are string, number, boolean, null, and undefined. 
 
+## Objects
+* In JavaSctipt everything is treated as an object.
+* Object are defined in similar ways as other languages
+* uses the `this` keyword to refer to object attributese
+* There are different ways of defining Objects
+   * The simpilest looks like `const car = {type:"Fiat", model:"500", color:"white"};`
+   * But Objects can also have class functions that are defined like other functions
+   * Objects can also have a constructor that must be set up as a function with the structure `constructor(id,title,CastMembers)`
+* Once a Object has been defined you can interact with it through its functions or thtrough its attributes
+* to call a Object function the syntax `Object.function()` is used
+* to access attributes either `Object.property or `Object['property']` is used
+
+
+
+## Functions
+
+
+
+
+
+## Other
+
+
+
+
+
+
 * Console interaction is awful
-- Output is done using console.log();
-- Input is a beast, best way I have found is to use 3rd party libraries
-- Specifically the library prompt-sync that allows you to take input in the format
-`const prompt = require("prompt-sync")({ sigint: true });
-let T1 = prompt("Title 1:");`
+  * Output is done using console.log();
+  * Input is a beast, best way I have found is to use 3rd party libraries
+  * Specifically the library prompt-sync that allows you to take input in the format
+```javascript
+const prompt = require("prompt-sync")({ sigint: true });
+let T1 = prompt("Title 1:");
+```
+
 
 # Data structures and Libraries 
 * flexible variables like python
