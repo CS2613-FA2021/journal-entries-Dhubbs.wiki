@@ -25,18 +25,18 @@
 
 
 ## Functions
-
-
-
-
+* follow same structure as in many other languages however there are some specialtys in javascript
+* can be declared
+  * `function a(){}`
+  * `add = (a, b) => a + b;`
+* any function can be assigned to a variable
+  * `let test = a;` assigns the function a to test
+  * `let test = a();` assigns the results of a to test
+* uses the return keyword to return values
 
 ## Other
-
-
-
-
-
-
+* Typically javascripts use a confusing structure of functions calling one another
+* 
 * Console interaction is awful
   * Output is done using console.log();
   * Input is a beast, best way I have found is to use 3rd party libraries
