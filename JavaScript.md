@@ -1,15 +1,21 @@
 # Syntax and Semantics 
 ## Variables
- 
-* Typical math functions +*-
+* many different ways to assign
+  * var which is a typical global variable
+  * let which is a block dependant variable
+  * const which is a constant
+
+* [Reference](https://www.w3schools.com/js/js_let.asp)
 * The five primitive data types are string, number, boolean, null, and undefined. 
+* both functions and objects can be assigned to variables
+
 
 ## Objects
 * In JavaSctipt everything is treated as an object.
 * Object are defined in similar ways as other languages
 * uses the `this` keyword to refer to object attributese
 * There are different ways of defining Objects
-   * The simpilest looks like `const car = {type:"Fiat", model:"500", color:"white"};`
+   * The simplest looks like `const car = {type:"Fiat", model:"500", color:"white"};`
    * But Objects can also have class functions that are defined like other functions
    * Objects can also have a constructor that must be set up as a function with the structure `constructor(id,title,CastMembers)`
 * Once a Object has been defined you can interact with it through its functions or thtrough its attributes
