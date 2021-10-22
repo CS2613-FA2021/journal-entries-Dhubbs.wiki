@@ -48,8 +48,39 @@ let T1 = prompt("Title 1:");
 
 
 # Data structures and Libraries 
-* flexible variables like python
-* uses the word let, can't tell the difference with var 
+## Data structures
+* flexible variables like python meaning that you can resassign the type of a variable with no issues
+```javascript
+let foo = 42;    // foo is now a number
+foo     = 'bar'; // foo is now a string
+foo     = true;  // foo is now a boolean
+```
+* Has 6 primitave types and everything else is treated as a object
+```javascript
+bool;
+null;
+undefined;
+number;
+bigint;
+string;
+symbol;
+Object;
+```
+* As javascript is a general-purpose language more advanced data structures can be built or used from preexisting implementation.
+* Queues,Stacks,Linked list,etc can all be used and implemented
+
+## Libraries
+* One large advantage to javascript is its package system and its simplicity
+* it is similar to the pip system but reffered to as npm standing for(node package manager)
+* npm has over 1.3 million packages and over 11 million users
+* packages can be installed with the syntax
+```bash
+npm install propmt-sync
+```
+* as packakges can depend on one another a single install can install many packages that are dependancys
+* This can be seen as a security concern and has caused issues in the past
+
+
 
 # Supported paradigms
 * having never programmed in javascript it seems to follow traditional paradigms
