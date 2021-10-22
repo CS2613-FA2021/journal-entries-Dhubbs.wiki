@@ -83,7 +83,23 @@ npm install propmt-sync
 
 
 # Supported paradigms
-* having never programmed in javascript it seems to follow traditional paradigms
+* Javascript supports a wide variety of paradigms
+* these include
+```bash
+functional
+object-oriented
+procedural
+prototypal programming
+```
+* javascript has great support for all of these programming styles
+* javascript object definitions was so popular that it has become a standard for passing data, json(javascript object notation)
 
 
 # Under the hood
+* Javascript runs on engines to process and run js code
+* a few of the popular engines are 
+```bash
+Chakra, Microsoft IE/Edge
+SpiderMonkey, FireFox
+V8, Chrome
+```
