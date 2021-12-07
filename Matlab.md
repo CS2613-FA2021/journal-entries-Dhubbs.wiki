@@ -66,4 +66,10 @@ end
 
 # Under-the-hood
 - Runs just like every other programming language
-- has a ver
+- has a very easy to use and tightly tied IDE
+- majority of the time programs are run using this IDE
+- however can aso be run on its own for other use cases
+
+
+Overall it is an interesting language however not one I would use again.
+It seems elementry in some ways and too specific in others, I would prefer racket over matlab
